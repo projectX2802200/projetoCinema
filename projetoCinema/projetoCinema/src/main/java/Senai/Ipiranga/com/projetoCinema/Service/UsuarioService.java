@@ -35,6 +35,7 @@ public class UsuarioService {
 				String auth = user.get().getUsuario()+":"+ usuario.get().getSenha();
 				byte[] encondedAuth = Base64.encodeBase64(auth.getBytes(Charset.forName("US-ASCII")));
 				String authHeader = "Basic" + new String(encondedAuth);
+				user.get().setToken(authHeader);
 				user.get().setId(usuario.get().getId());
 				user.get().setNome(usuario.get().getNome());
 				user.get().setFoto(usuario.get().getFoto());

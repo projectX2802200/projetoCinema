@@ -11,4 +11,5 @@ public interface IngressoRepository extends JpaRepository<Ingresso, Long> {
 	public List<Ingresso> findByAssentosContainingIgnoreCase(String Assentos);
 	public List<Ingresso> findByAlimentosContainingIgnoreCase(String Alimentos);
 	public Optional<Ingresso>findByPagamentos(String Pagamentos );
+	
 }
