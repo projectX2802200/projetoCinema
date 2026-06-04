@@ -1,4 +1,4 @@
-package Senai.Ipiranga.com.projetoCinema.Controller;
+ package Senai.Ipiranga.com.projetoCinema.Controller;
 
 import java.util.List;
 import java.util.Optional;
